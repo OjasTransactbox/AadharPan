@@ -1,0 +1,26 @@
+# Python virtual env
+venv/
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# YOLO / models (optional but recommended)
+runs/
+*.pt
+*.onnx
+

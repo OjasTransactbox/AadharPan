@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pillow
+numpy
+aiofiles
+python-multipart
+ultralytics
+pytesseract
